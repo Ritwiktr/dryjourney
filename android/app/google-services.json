@@ -1,64 +1,48 @@
 {
   "project_info": {
-    "project_number": "405102841785",
-    "project_id": "quittr-98927",
-    "storage_bucket": "quittr-98927.firebasestorage.app"
+    "project_number": "842947727616",
+    "project_id": "dryjourney-33b45",
+    "storage_bucket": "dryjourney-33b45.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:405102841785:android:3fe64fc1d8da56f5ecf068",
+        "mobilesdk_app_id": "1:842947727616:android:aee2c1efece241adeca3e5",
         "android_client_info": {
-          "package_name": "com.breakfree"
+          "package_name": "com.app.dryjourney"
         }
       },
       "oauth_client": [
         {
-          "client_id": "405102841785-0872dpecu013h0fvgj2g1t4msmg2cksn.apps.googleusercontent.com",
+          "client_id": "842947727616-61hhj7ab38r214hbfjnonirtjo0hg8np.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.breakfree",
-            "certificate_hash": "894bd2b24d6a5879337f00e00064114fefaa7c8d"
+            "package_name": "com.app.dryjourney",
+            "certificate_hash": "cbd2ea7d6002d5337c3d65d5a3838f01a49ae1e6"
           }
         },
         {
-          "client_id": "405102841785-8o684qued0ic8j0dchi67p9ggkhms4i5.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.breakfree",
-            "certificate_hash": "e0ee0a0b0a00a0935904eedfce1d2e3ef7ccd659"
-          }
-        },
-        {
-          "client_id": "405102841785-k9f8jerlsevou70h953rd5qnclftem2n.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.breakfree",
-            "certificate_hash": "88f3702963beef2a6544276d0bd15a470efe0fc0"
-          }
-        },
-        {
-          "client_id": "405102841785-ugd2dlgebbotlv31ldtq10jj0jg22nd4.apps.googleusercontent.com",
+          "client_id": "842947727616-tt984rrufsiu44cc0936ivgk0087s5dp.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyBi46EOYokPvSzLGI1nq8fq1wshXD5C9Kw"
+          "current_key": "AIzaSyBoqs4O1KC-oEs7cmF3jKEWua9qJCLq1og"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "405102841785-ugd2dlgebbotlv31ldtq10jj0jg22nd4.apps.googleusercontent.com",
+              "client_id": "842947727616-tt984rrufsiu44cc0936ivgk0087s5dp.apps.googleusercontent.com",
               "client_type": 3
             },
             {
-              "client_id": "405102841785-dqmcj4hg10855am8gmpg0l7buf4iipiu.apps.googleusercontent.com",
+              "client_id": "842947727616-8egoqhhpacbmtagg042g1tv6ctdarrog.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.breakfree"
+                "bundle_id": "com.app.dryjourney"
               }
             }
           ]

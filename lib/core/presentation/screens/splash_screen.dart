@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:quittr/core/routing/app_router.dart';
 import 'package:quittr/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:quittr/features/paywall/presentation/bloc/paywall_bloc.dart';
+import '../../constants/string_constants.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -81,9 +82,13 @@ class _SplashScreenState extends State<SplashScreen>
                 AppRouter.isGoogleTestUser = true;
               }
 
-              context.read<SubscriptionBloc>().add(
-                    CheckSubscriptionEvent(userId: state.user.id),
-                  );
+              // context.read<SubscriptionBloc>().add(
+              //       CheckSubscriptionEvent(userId: state.user.id),
+              //     );
+
+              // Bypass the paywall
+              AppRouter.isSubscribed = true;
+              isSubscribed = true;
             } else {
               isAuthenticated = false;
               AppRouter.isAuthenticated = false;
@@ -156,7 +161,7 @@ class _SplashScreenState extends State<SplashScreen>
                         ),
                         const SizedBox(height: 40),
                         Text(
-                          'NoTempt',
+                          Constants.appName,
                           style: Theme.of(context)
                               .textTheme
                               .headlineLarge
@@ -167,7 +172,7 @@ class _SplashScreenState extends State<SplashScreen>
                         ),
                         const SizedBox(height: 8),
                         Text(
-                          'Your Journey to Freedom',
+                          Constants.appTagline,
                           style:
                               Theme.of(context).textTheme.titleMedium?.copyWith(
                                     color: Theme.of(context)

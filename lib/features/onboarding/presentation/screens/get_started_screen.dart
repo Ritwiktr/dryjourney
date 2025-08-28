@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../../../../core/constants/string_constants.dart';
 
 class GetStartedScreen extends StatefulWidget {
   const GetStartedScreen({super.key});
@@ -61,7 +62,7 @@ class _GetStartedScreenState extends State<GetStartedScreen> {
                 const SizedBox(height: 40),
                 // Welcome Text
                 Text(
-                  'Welcome to NoTempt',
+                  Constants.appName,
                   style: Theme.of(context).textTheme.headlineMedium?.copyWith(
                         fontFamily: GoogleFonts.poppins().fontFamily,
                         fontWeight: FontWeight.bold,
@@ -71,7 +72,7 @@ class _GetStartedScreenState extends State<GetStartedScreen> {
                 ),
                 const SizedBox(height: 16),
                 Text(
-                  'Your journey to a better life starts here.',
+                  Constants.appTagline,
                   style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                         color: Theme.of(context).colorScheme.onSurfaceVariant,
                       ),

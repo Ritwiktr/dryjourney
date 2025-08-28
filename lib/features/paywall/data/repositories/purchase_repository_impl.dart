@@ -362,7 +362,7 @@ class SubscriptionRepositoryImpl implements SubscriptionRepository {
         "productId": productId,
         "uid": user.uid,
         "email": user.email,
-        "name": user.displayName ?? "NoTempt User",
+        "name": user.displayName ?? "DryJourney User",
         "successUrl": successUrl
       });
 

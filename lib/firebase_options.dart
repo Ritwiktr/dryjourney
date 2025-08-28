@@ -41,32 +41,30 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBr6NCGVOjnavSWqPj6iv6zCdTIAll8oy8',
-    appId: '1:405102841785:web:7bf60b7b7275caf2ecf068',
-    messagingSenderId: '405102841785',
-    projectId: 'quittr-98927',
-    authDomain: 'quittr-98927.firebaseapp.com',
-    storageBucket: 'quittr-98927.firebasestorage.app',
-    measurementId: 'G-1SD859Z74Q',
+    apiKey: 'AIzaSyBuqNWzkmDlUouxBvz377q_Z-XzEtMis3A',
+    appId: '1:842947727616:web:e74c440b68c3e489eca3e5',
+    messagingSenderId: '842947727616',
+    projectId: 'dryjourney-33b45',
+    authDomain: 'dryjourney-33b45.firebaseapp.com',
+    storageBucket: 'dryjourney-33b45.firebasestorage.app',
+    measurementId: 'G-3FBBEP3HM7',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBi46EOYokPvSzLGI1nq8fq1wshXD5C9Kw',
-    appId: '1:405102841785:android:3fe64fc1d8da56f5ecf068',
-    messagingSenderId: '405102841785',
-    projectId: 'quittr-98927',
-    storageBucket: 'quittr-98927.firebasestorage.app',
+    apiKey: 'AIzaSyBoqs4O1KC-oEs7cmF3jKEWua9qJCLq1og',
+    appId: '1:842947727616:android:aee2c1efece241adeca3e5',
+    messagingSenderId: '842947727616',
+    projectId: 'dryjourney-33b45',
+    storageBucket: 'dryjourney-33b45.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBe09cqS1xrTXcnqywS6HdHM6O217ZjRAs',
-    appId: '1:405102841785:ios:7bd01566009cedbdecf068',
-    messagingSenderId: '405102841785',
-    projectId: 'quittr-98927',
-    storageBucket: 'quittr-98927.firebasestorage.app',
-    androidClientId: '405102841785-0872dpecu013h0fvgj2g1t4msmg2cksn.apps.googleusercontent.com',
-    iosClientId: '405102841785-dqmcj4hg10855am8gmpg0l7buf4iipiu.apps.googleusercontent.com',
-    iosBundleId: 'com.breakfree',
+    apiKey: 'AIzaSyBKXdnlPTbX9ex6e7ONMo8i-_T0X63TkWM',
+    appId: '1:842947727616:ios:401cd93cad474f0deca3e5',
+    messagingSenderId: '842947727616',
+    projectId: 'dryjourney-33b45',
+    storageBucket: 'dryjourney-33b45.firebasestorage.app',
+    iosBundleId: 'com.app.dryjourney',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(

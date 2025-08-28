@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:quittr/core/injection_container.dart';
+import '../../../../core/constants/string_constants.dart';
 import '../bloc/settings_bloc.dart';
 import '../../domain/entities/app_settings.dart';
 
@@ -95,7 +96,7 @@ class SettingsScreen extends StatelessWidget {
                   [
                     ListTile(
                       title: const Text('Version'),
-                      trailing: const Text('1.0.0'),
+                      trailing: Text(Constants.appVersion),
                     ),
                     ListTile(
                       title: const Text('Licenses'),

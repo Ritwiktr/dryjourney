@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'core/constants/string_constants.dart';
 import 'package:quittr/core/bloc_observer.dart';
 import 'package:quittr/core/injection_container.dart' as di;
 import 'package:quittr/core/presentation/theme/theme.dart';
@@ -65,7 +66,7 @@ class QuittrApp extends StatelessWidget {
           final theme = MaterialTheme(GoogleFonts.poppinsTextTheme());
           return MaterialApp.router(
             routerConfig: AppRouter.router,
-            title: 'NoTempt',
+            title: Constants.appName,
             debugShowCheckedModeBanner: false,
             theme: theme.light(),
             darkTheme: theme.dark(),

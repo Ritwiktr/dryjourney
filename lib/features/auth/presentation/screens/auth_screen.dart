@@ -10,9 +10,9 @@ import 'package:quittr/core/routing/app_router.dart';
 import 'package:quittr/features/paywall/presentation/bloc/paywall_bloc.dart';
 import '../bloc/auth_bloc.dart';
 import '../widgets/social_auth_button.dart';
+import '../../../../core/constants/string_constants.dart';
 
 class AuthScreen extends StatelessWidget {
-  
   const AuthScreen({super.key});
 
   @override
@@ -64,8 +64,12 @@ class AuthScreen extends StatelessWidget {
     if (authState.user.isNewUser) {
       _startQuiz(context);
     } else {
-      BlocProvider.of<SubscriptionBloc>(context)
-          .add(CheckSubscriptionEvent(userId: authState.user.id));
+      // BlocProvider.of<SubscriptionBloc>(context)
+      //     .add(CheckSubscriptionEvent(userId: authState.user.id));
+
+      // Bypass the paywall
+      AppRouter.isSubscribed = true;
+      context.go('/home');
     }
   }
 
@@ -204,7 +208,7 @@ class _AuthScreenContent extends StatelessWidget {
     return Column(
       children: [
         Text(
-          'Welcome to NoTempt',
+          'Welcome to ' + Constants.appName,
           style: GoogleFonts.poppins(
             fontSize: 28,
             fontWeight: FontWeight.bold,
@@ -214,7 +218,7 @@ class _AuthScreenContent extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         Text(
-          'Start your journey to a healthier life',
+          Constants.appTagline,
           style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 color: Theme.of(context).colorScheme.onSurfaceVariant,
               ),

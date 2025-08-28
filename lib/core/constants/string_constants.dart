@@ -1,7 +1,10 @@
 class Constants {
+  static const String appName = "DryJourney";
+  static const String appTagline = "Your Journey to Sobriety Starts Here";
+  static const String appVersion = "1.0.0";
   static const String pledgeBottomSheetHeading = 'Pledge Sobriety Today';
   static const String pledgeBottomSheetSubHeading =
-      "Make a commitment to yourself not to masturbate for today. You'll receive a notification in 24 hours to check in and see how you did.";
+      "Make a commitment to yourself not to drink for today. You'll receive a notification in 24 hours to check in and see how you did.";
   static const String pledgeBottomSheetBoxHeading1 = "Achievable Goal";
   static const String pledgeBottomSheetBoxHeading2 = "Take it Easy";
   static const String pledgeBottomSheetBoxHeading3 = "Success is Inevitable";
@@ -15,6 +18,7 @@ class Constants {
   static const String pledgeDialougeBoxSubHeading =
       "You'll receive a notification in 24 hours to check in and see how you did.";
 
-  static const String podcastUrl = "https://www.youtube.com/watch?v=lJlX37bnPnE";
+  static const String podcastUrl =
+      "https://youtu.be/eDOmD_03fO4?si=ssgGkZKYxS0Lx-yw";
   static const String planTitle = "Premium Plan";
 }
