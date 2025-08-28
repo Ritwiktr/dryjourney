@@ -85,11 +85,13 @@ class _ChooseGoalsScreenState extends State<ChooseGoalsScreen> {
       final userId = authState is AuthAuthenticated
           ? authState.user.id
           : (authState as AuthLoggedIn).user.id;
-      BlocProvider.of<SubscriptionBloc>(context)
-          .add(CheckSubscriptionEvent(userId: userId));
-    }
+      // BlocProvider.of<SubscriptionBloc>(context)
+      //     .add(CheckSubscriptionEvent(userId: userId));
 
-    //context.go('/home');
+      // Bypass the paywall
+      AppRouter.isSubscribed = true;
+      context.go('/home');
+    }
   }
 
   @override

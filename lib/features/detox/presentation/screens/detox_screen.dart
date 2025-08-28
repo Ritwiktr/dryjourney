@@ -28,7 +28,6 @@ class _DetoxScreenState extends State<DetoxScreen>
       duration: const Duration(seconds: 4),
     );
 
-
     // Add listener to make breathing continuous
     _breathingController.addStatusListener((status) {
       if (status == AnimationStatus.completed) {
@@ -47,7 +46,6 @@ class _DetoxScreenState extends State<DetoxScreen>
     _detoxBloc.close();
     super.dispose();
   }
-
 
   @override
   Widget build(BuildContext context) {
@@ -277,23 +275,12 @@ class _DetoxScreenState extends State<DetoxScreen>
                   try {
                     final url = Uri.parse(Constants.podcastUrl);
                     // url to url
-                    if (await canLaunchUrl(url)) {
-                      await launchUrl(
-                        url,
-                        mode: LaunchMode.externalApplication
-                        );
-                    } else {
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(
-                          content: Text('Something went wrong'),
-                        ),
-                      );
-                    }
+                    await launchUrl(url, mode: LaunchMode.externalApplication);
                   } catch (e) {
                     debugPrint('Error launching URL: $e');
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(
-                        content: Text('Error launching URL'),
+                        content: Text('Something went wrong'),
                       ),
                     );
                   }

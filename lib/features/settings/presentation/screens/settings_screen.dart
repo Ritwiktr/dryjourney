@@ -98,13 +98,6 @@ class SettingsScreen extends StatelessWidget {
                       title: const Text('Version'),
                       trailing: Text(Constants.appVersion),
                     ),
-                    ListTile(
-                      title: const Text('Licenses'),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: () {
-                        showLicensePage(context: context);
-                      },
-                    ),
                   ],
                 ),
               ],

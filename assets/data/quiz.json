@@ -2,27 +2,27 @@
     "questions": [
         {
             "id": 1,
-            "question": "When did you first encounter adult content online?",
+            "question": "At what age did you start drinking alcohol (more than a few sips)?",
             "options": [
-                "Under 12 years old",
-                "Between 13-16 years",
-                "Between 17-24 years", 
-                "25 years or above"
+                "Under 13",
+                "13-16",
+                "17-21",
+                "22 or later / Never"
             ]
         },
         {
             "id": 2,
-            "question": "What is your current frequency of consuming adult content?",
+            "question": "How often do you currently drink?",
             "options": [
-                "Multiple times per day",
                 "Daily",
-                "Several times weekly",
-                "Once weekly or less"
+                "4-6 days per week",
+                "1-3 days per week",
+                "Less than weekly / Never"
             ]
         },
         {
             "id": 3,
-            "question": "Over time, have you found yourself consuming adult content more frequently?",
+            "question": "Has your drinking frequency increased in the past 12 months?",
             "options": [
                 "Yes",
                 "No"
@@ -30,7 +30,7 @@
         },
         {
             "id": 4,
-            "question": "Do you find yourself seeking increasingly intense content over time?",
+            "question": "Do you find you need more drinks to feel the same effect?",
             "options": [
                 "Yes",
                 "No"
@@ -38,62 +38,65 @@
         },
         {
             "id": 5,
-            "question": "When did you have your first intimate experience?",
+            "question": "On a typical drinking day, how many standard drinks do you have?",
             "options": [
-                "Before age 13",
-                "Between 13-17 years",
-                "Age 18 or older",
-                "No experience yet"
+                "7 or more",
+                "4-6",
+                "2-3",
+                "0-1"
             ]
         },
         {
             "id": 6,
-            "question": "How do you identify?",
+            "question": "How often do you drink to change your mood or cope with stress?",
             "options": [
-                "Male",
-                "Female",
-                "Non-binary"
+                "Very often",
+                "Sometimes",
+                "Rarely",
+                "Never"
             ]
         },
         {
             "id": 7,
-            "question": "How often do you require adult content for intimate arousal?",
+            "question": "Do you experience morning fatigue, anxiety, or low mood after drinking?",
             "options": [
-                "Most times",
+                "Often",
                 "Sometimes",
-                "Seldom or never"
+                "Rarely",
+                "Never"
             ]
         },
         {
             "id": 8,
-            "question": "Do you seek adult content when dealing with emotional challenges?",
+            "question": "How often do alcohol cravings distract you from tasks?",
             "options": [
                 "Often",
                 "Sometimes",
-                "Rarely or never"
+                "Rarely",
+                "Never"
             ]
         },
         {
             "id": 9,
-            "question": "Is viewing adult content your response to stress?",
+            "question": "Have you tried to cut down and found it difficult?",
             "options": [
-                "Usually",
-                "Sometimes",
-                "Rarely or never"
+                "Yes",
+                "No"
             ]
         },
         {
             "id": 10,
-            "question": "Do you access adult content when feeling unstimulated?",
+            "question": "Do you skip responsibilities or plans because of drinking or recovery?",
             "options": [
-                "Often",
+                "Frequently",
                 "Sometimes",
-                "Rarely or never"
+                "Rarely",
+                "Never"
             ]
         },
         {
             "id": 11,
-            "question": "Have you made any financial transactions for adult content?",
+            "question": "Have you spent more money on alcohol than intended recently?",
             "options": [
                 "Yes",
                 "No"

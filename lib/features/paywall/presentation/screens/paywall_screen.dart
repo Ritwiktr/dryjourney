@@ -7,6 +7,7 @@ import 'dart:io' show Platform;
 import 'package:quittr/core/routing/app_router.dart';
 import 'package:quittr/features/paywall/domain/entities/product.dart';
 import 'package:quittr/features/paywall/domain/entities/subscribed_product.dart';
+import 'package:quittr/core/constants/string_constants.dart';
 import '../bloc/paywall_bloc.dart';
 import 'paywall_web_stub.dart' if (dart.library.html) 'paywall_web.dart';
 
@@ -25,11 +26,15 @@ class _PaywallScreenState extends State<PaywallScreen> {
     super.initState();
 
     final productIds = !kIsWeb && Platform.isIOS
-        ? {'weekly1', 'monthly1', 'yearly1'}
-        : {'notempt'};
+        ? {
+            Constants.weeklySubscriptionId,
+            Constants.monthlySubscriptionId,
+            Constants.yearlySubscriptionId,
+          }
+        : {Constants.androidSubscriptionId};
 
     final state = context.read<SubscriptionBloc>().state;
-   
+
     if (state is SubscribedState &&
         state.subscribedProduct.status == SubscriptionStatus.active) {
       // If already subscribed, redirect to home

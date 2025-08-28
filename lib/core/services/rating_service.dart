@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:logger/logger.dart';
+import 'package:quittr/core/constants/string_constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -58,8 +59,7 @@ class RatingService {
   }
 
   Future<void> openPlayStore() async {
-    const playStoreUrl =
-        'https://play.google.com/store/apps/details?id=com.breakfree';
+    const playStoreUrl = Constants.playStoreUrl;
     final uri = Uri.parse(playStoreUrl);
     if (await canLaunchUrl(uri)) {
       await launchUrl(uri, mode: LaunchMode.externalApplication);

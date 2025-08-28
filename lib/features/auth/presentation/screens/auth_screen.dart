@@ -212,7 +212,7 @@ class _AuthScreenContent extends StatelessWidget {
     return Column(
       children: [
         Text(
-          'Welcome to ' + Constants.appName,
+          'Welcome to ${Constants.appName}',
           style: GoogleFonts.poppins(
             fontSize: 28,
             fontWeight: FontWeight.bold,

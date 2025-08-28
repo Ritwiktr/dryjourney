@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:quittr/core/constants/string_constants.dart';
 
 class QuizResultScreen extends StatefulWidget {
   final Map userInfo;
@@ -92,7 +93,7 @@ class _QuizResultScreenState extends State<QuizResultScreen>
                       ),
                       const SizedBox(height: 24),
                       Text(
-                        'Your responses indicate a clear\ndependance on internet porn*',
+                        Constants.resultMessage,
                         style: GoogleFonts.poppins(
                           fontSize: 18,
                           height: 1.4,
@@ -132,7 +133,7 @@ class _QuizResultScreenState extends State<QuizResultScreen>
                             ),
                           ),
                           Text(
-                            ' higher dependence on porn',
+                            Constants.resultScoreMessage,
                             style: GoogleFonts.poppins(fontSize: 16),
                           ),
                           Icon(Icons.arrow_upward, color: Color(0xFFE57373)),

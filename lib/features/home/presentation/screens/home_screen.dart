@@ -87,10 +87,9 @@ class _HomeScreenState extends State<HomeScreen> {
           );
         },
         onPlayStoreRatingRequested: () {
-
-         if(Platform.isAndroid) {
-           _showPlayStoreRatingRequest();
-         }
+          if (Platform.isAndroid) {
+            _showPlayStoreRatingRequest();
+          }
         },
       ),
     );
