@@ -175,32 +175,36 @@ class _AuthScreenContent extends StatelessWidget {
     return Hero(
       tag: 'app_logo',
       child: Container(
-        width: 120,
-        height: 120,
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [
-              Theme.of(context).colorScheme.primary,
-              Theme.of(context).colorScheme.tertiary,
+          width: 120,
+          height: 120,
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [
+                Theme.of(context).colorScheme.primary,
+                Theme.of(context).colorScheme.tertiary,
+              ],
+            ),
+            shape: BoxShape.circle,
+            boxShadow: [
+              BoxShadow(
+                color: Theme.of(context).colorScheme.primary.withAlpha(76),
+                blurRadius: 24,
+                offset: const Offset(0, 12),
+              ),
             ],
           ),
-          shape: BoxShape.circle,
-          boxShadow: [
-            BoxShadow(
-              color: Theme.of(context).colorScheme.primary.withAlpha(76),
-              blurRadius: 24,
-              offset: const Offset(0, 12),
+          child: Padding(
+            padding: const EdgeInsets.all(24.0),
+            child: SvgPicture.asset(
+              Constants.logoAssetPath,
+              height: 48,
+              width: 48,
+              colorFilter: ColorFilter.mode(
+                  Theme.of(context).colorScheme.onPrimary, BlendMode.srcIn),
             ),
-          ],
-        ),
-        child: Icon(
-          Icons.healing_rounded,
-          size: 48,
-          color: Theme.of(context).colorScheme.onPrimary,
-        ),
-      ),
+          )),
     );
   }
 

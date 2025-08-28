@@ -157,6 +157,7 @@ flutter:
   assets:
     - assets/illustrations/
     - assets/data/
+    - assets/icon/
     - assets/images/
     - assets/images/onboarding/
     - assets/images/icons/

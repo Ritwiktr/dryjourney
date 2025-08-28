@@ -21,4 +21,5 @@ class Constants {
   static const String podcastUrl =
       "https://youtu.be/eDOmD_03fO4?si=ssgGkZKYxS0Lx-yw";
   static const String planTitle = "Premium Plan";
+  static const String logoAssetPath = "assets/icon/logo.svg";
 }
