@@ -1,8 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:quittr/core/constants/string_constants.dart';
 import 'package:quittr/core/pref%20utils/pref_utils.dart';
 import 'package:quittr/features/achievements/presentation/bloc/achievements_bloc.dart';
 import 'package:quittr/features/pledge/presentation/screens/pledge_screen.dart';
@@ -164,13 +164,14 @@ class _RelapseTrackerScreenState extends State<RelapseTrackerScreen> {
                 FloatingActionButtonLocation.centerFloat,
             appBar: AppBar(
               actions: [
-                IconButton(
-                  icon: const Icon(Icons.workspace_premium_rounded),
-                  onPressed: () {
-                    // Navigate to subscription management screen
-                    context.push('/subscription-management');
-                  },
-                ),
+                if (Constants.isIAPAvailable)
+                  IconButton(
+                    icon: const Icon(Icons.workspace_premium_rounded),
+                    onPressed: () {
+                      // Navigate to subscription management screen
+                      context.push('/subscription-management');
+                    },
+                  ),
                 IconButton(
                   icon: const Icon(Icons.emoji_events_outlined),
                   onPressed: () {
@@ -211,7 +212,7 @@ class _RelapseTrackerScreenState extends State<RelapseTrackerScreen> {
                       return Column(
                         children: [
                           Text(
-                            "You've been porn-free for:",
+                            Constants.homeTitle,
                             style: GoogleFonts.poppins(
                               fontSize:
                                   MediaQuery.sizeOf(context).height * 0.015,

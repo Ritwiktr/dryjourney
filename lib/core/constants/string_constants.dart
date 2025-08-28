@@ -9,6 +9,7 @@ class Constants {
   static const String appName = "DryJourney";
   static const String appTagline = "Your Journey to Sobriety Starts Here";
   static const String appVersion = "1.0.0";
+  static const bool isIAPAvailable = false;
   static const String pledgeBottomSheetHeading = 'Pledge Sobriety Today';
   static const String pledgeBottomSheetSubHeading =
       "Make a commitment to yourself not to drink for today. You'll receive a notification in 24 hours to check in and see how you did.";
@@ -26,6 +27,10 @@ class Constants {
   static const String pledgeDialougeBoxSubHeading =
       "You'll receive a notification in 24 hours to check in and see how you did.";
 
+  static const String homeTitle = "You've been alcohol-free for:";
+  static const String detoxTitle =
+      "Detox is recommended as soon as possible after alcohol use";
+  static const detoxSessionMessage = "How long was your drinking session?";
   static const String podcastUrl =
       "https://youtu.be/eDOmD_03fO4?si=ssgGkZKYxS0Lx-yw";
   static const String playStoreUrl =

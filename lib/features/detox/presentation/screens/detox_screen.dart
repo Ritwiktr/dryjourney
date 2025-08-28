@@ -117,7 +117,7 @@ class _DetoxScreenState extends State<DetoxScreen>
           mainAxisAlignment: MainAxisAlignment.center,
           children: const [
             Text(
-              'Detox is recommended as soon as possible after porn use',
+              Constants.detoxTitle,
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 24,
@@ -145,7 +145,7 @@ class _DetoxScreenState extends State<DetoxScreen>
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               const Text(
-                'How long was your porn session?',
+                Constants.detoxSessionMessage,
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 24,
