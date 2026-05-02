@@ -28,6 +28,7 @@ class _JournalScreenState extends State<JournalScreen> {
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
+      useSafeArea: true,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(
           top: Radius.circular(20),
@@ -36,90 +37,95 @@ class _JournalScreenState extends State<JournalScreen> {
       constraints: BoxConstraints(
         maxHeight: MediaQuery.of(context).size.height * 0.9,
       ),
-      builder: (context) => Padding(
-        padding: EdgeInsets.only(
-          bottom: MediaQuery.of(context).viewInsets.bottom,
-          top: 16,
-        ),
-        child: Column(
-          mainAxisSize: MainAxisSize.max,
-          children: [
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 6),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  TextButton(
-                    onPressed: () => context.pop(),
-                    child: const Text('Cancel'),
-                  ),
-                  TextButton(
-                    onPressed: () {
-                      if (titleController.text.isNotEmpty) {
-                        // Add journal entry using the bloc
-                        context.read<JournalBloc>().add(
-                              AddJournalEntryEvent(
-                                title: titleController.text,
-                                description: descriptionController.text,
-                              ),
-                            );
+      builder: (context) => SafeArea(
+        top: true,
+        bottom: false,
+        child: Padding(
+          padding: EdgeInsets.only(
+            bottom: MediaQuery.of(context).viewInsets.bottom,
+            top: 16,
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.max,
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 6),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    TextButton(
+                      onPressed: () => Navigator.of(context).pop(),
+                      child: const Text('Cancel'),
+                    ),
+                    TextButton(
+                      onPressed: () {
+                        if (titleController.text.isNotEmpty) {
+                          // Add journal entry using the bloc
+                          context.read<JournalBloc>().add(
+                                AddJournalEntryEvent(
+                                  title: titleController.text,
+                                  description: descriptionController.text,
+                                ),
+                              );
 
-                        // Check if this is the first journal entry by examining the state
-                        final journalState = context.read<JournalBloc>().state;
-                        if (journalState is JournalLoadedState &&
-                            journalState.entries.isEmpty) {
-                          // This is the first entry, trigger achievement
-                          context.read<AchievementsBloc>().add(
-                              UnlockAchievementEvent(
-                                  UnlockAchievementEvent.firstJournal));
+                          // Check if this is the first journal entry by examining the state
+                          final journalState =
+                              context.read<JournalBloc>().state;
+                          if (journalState is JournalLoadedState &&
+                              journalState.entries.isEmpty) {
+                            // This is the first entry, trigger achievement
+                            context.read<AchievementsBloc>().add(
+                                UnlockAchievementEvent(
+                                    UnlockAchievementEvent.firstJournal));
+                          }
+                          Navigator.of(context).pop();
                         }
-                        context.pop();
-                      }
-                    },
-                    child: const Text('Save'),
-                  ),
-                ],
+                      },
+                      child: const Text('Save'),
+                    ),
+                  ],
+                ),
               ),
-            ),
-            const SizedBox(height: 10),
-            Expanded(
-              child: SingleChildScrollView(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Text(
-                        'Notes',
-                        style: TextStyle(
-                          fontSize: 20,
-                          fontWeight: FontWeight.bold,
+              const SizedBox(height: 10),
+              Expanded(
+                child: SingleChildScrollView(
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          'Notes',
+                          style: TextStyle(
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 8),
-                      TextField(
-                        controller: titleController,
-                        decoration: const InputDecoration(
-                          labelText: 'Title',
-                          border: OutlineInputBorder(),
+                        const SizedBox(height: 8),
+                        TextField(
+                          controller: titleController,
+                          decoration: const InputDecoration(
+                            labelText: 'Title',
+                            border: OutlineInputBorder(),
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 16),
-                      TextField(
-                        controller: descriptionController,
-                        decoration: const InputDecoration(
-                          labelText: 'Description',
-                          border: OutlineInputBorder(),
+                        const SizedBox(height: 16),
+                        TextField(
+                          controller: descriptionController,
+                          decoration: const InputDecoration(
+                            labelText: 'Description',
+                            border: OutlineInputBorder(),
+                          ),
+                          maxLines: 4,
                         ),
-                        maxLines: 4,
-                      ),
-                      const SizedBox(height: 16),
-                    ],
+                        const SizedBox(height: 16),
+                      ],
+                    ),
                   ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

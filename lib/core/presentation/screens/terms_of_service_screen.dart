@@ -61,7 +61,7 @@ class TermsOfServiceScreen extends StatelessWidget {
             _buildSection(
               context,
               '6. Disclaimer',
-              'The App is provided for informational and self-improvement purposes only. It does not provide medical or psychological advice. If you are experiencing distress or addiction, please consult a qualified professional.',
+              'The App is provided for informational and self-improvement purposes only. It does not provide medical, psychological, or professional advice. All health-related information is general in nature and should not replace consultation with qualified healthcare professionals. If you are experiencing distress, addiction, or any health concerns, please consult a qualified professional immediately.',
             ),
             const SizedBox(height: 16),
             _buildSection(

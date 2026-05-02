@@ -2,43 +2,43 @@
   "side_effects": [
     {
       "id": 1,
-      "text": "Reduced sleep quality and fragmented REM, causing next-day fatigue."
+      "text": "Reduced sleep quality and next-day fatigue."
     },
     {
       "id": 2,
-      "text": "Increased anxiety or low mood due to rebound neurochemical shifts."
+      "text": "Increased anxiety or low mood."
     },
     {
       "id": 3,
-      "text": "Impaired liver function over time (fatty change, inflammation)."
+      "text": "Potential impact on liver function over time."
     },
     {
       "id": 4,
-      "text": "Elevated blood pressure and heart strain with regular heavy use."
+      "text": "Elevated blood pressure with regular heavy use."
     },
     {
       "id": 5,
-      "text": "Lowered immunity and slower recovery from illness or workouts."
+      "text": "Lowered immunity and slower recovery."
     },
     {
       "id": 6,
-      "text": "Memory lapses and reduced focus impacting work or study quality."
+      "text": "Memory lapses and reduced focus."
     },
     {
       "id": 7,
-      "text": "Relationship tension from mood swings, irritability, or absence."
+      "text": "Relationship tension from mood swings or irritability."
     },
     {
       "id": 8,
-      "text": "Financial leakage—small frequent purchases compounding monthly."
+      "text": "Financial impact from frequent purchases."
     },
     {
       "id": 9,
-      "text": "Weight gain risk from late-night snacking and calorie-dense drinks."
+      "text": "Weight gain risk from late-night snacking."
     },
     {
       "id": 10,
-      "text": "Increased accident risk due to slowed reaction and coordination."
+      "text": "Increased accident risk due to slowed reaction time."
     }
   ]
 }

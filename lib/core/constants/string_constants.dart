@@ -41,9 +41,9 @@ class Constants {
 
   static const List<Map> onboardingData = [
     {
-      "title": "Alcohol changes the brain",
+      "title": "Understanding alcohol dependence",
       "description":
-          "Alcohol floods reward pathways with dopamine. Over time the brain adapts, meaning you need more drinks to feel the same ‘normal’.",
+          "With repeated use, the brain adapts and tolerance develops, meaning you may need more drinks to feel the same effect.",
       "backgroundColor": Color(0xffd9042a),
     },
     {
@@ -53,15 +53,15 @@ class Constants {
       "backgroundColor": Color(0xffd9042a),
     },
     {
-      "title": "Hidden health risks",
+      "title": "General health considerations",
       "description":
-          "Sleep disruption, low energy, anxiety spikes, liver strain, and reduced immunity often start long before obvious warning signs.",
+          "Regular alcohol use can impact sleep quality, energy levels, mood, and overall well-being over time.",
       "backgroundColor": Color(0xffd9042a),
     },
     {
-      "title": "Mood & motivation dip",
+      "title": "Mood & motivation impact",
       "description":
-          "After the brief buzz, brain chemistry swings can increase stress, low mood, and procrastination—fueling another urge to drink.",
+          "After the initial effects wear off, many people experience increased stress, low mood, and decreased motivation.",
       "backgroundColor": Color(0xffd9042a),
     },
     {

@@ -28,18 +28,25 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.app.dryjourney"
-    compileSdk = 35
-    ndkVersion = flutter.ndkVersion
+    compileSdk = 36
+    ndkVersion = "26.1.10909125"
+
+    packaging {
+        // Ensure native libs are uncompressed (required for 16KB alignment)
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
 
     compileOptions {
         // Flag to enable support for the new language APIs
         coreLibraryDesugaringEnabled true
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_1_8
+        jvmTarget = "17"
     }
 
     defaultConfig {
@@ -48,28 +55,35 @@ android {
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdkVersion flutter.minSdkVersion
-        targetSdkVersion  = 34
+        targetSdkVersion  = 35
         versionCode = 7
         versionName = 3
         multiDexEnabled true
     }
 
     signingConfigs {
-        release {
-            keyAlias = keystoreProperties["keyAlias"] as String
-            keyPassword = keystoreProperties["keyPassword"] as String
-           storeFile = keystoreProperties["storeFile"] ? file(keystoreProperties["storeFile"]) : null
-            storePassword = keystoreProperties["storePassword"] as String
+        if (keystorePropertiesFile.exists() && 
+            keystoreProperties["storeFile"] != null && 
+            keystoreProperties["keyAlias"] != null) {
+            release {
+                keyAlias = keystoreProperties["keyAlias"]
+                keyPassword = keystoreProperties["keyPassword"]
+                storeFile = file(keystoreProperties["storeFile"])
+                storePassword = keystoreProperties["storePassword"]
+            }
         }
-        }
+    }
 
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            // signingConfig = signingConfigs.debug // for debug
-            signingConfig  null // for release
-            // signingConfig = signingConfigs.getByName("release")
+            if (keystorePropertiesFile.exists() && 
+                keystoreProperties["storeFile"] != null && 
+                keystoreProperties["keyAlias"] != null) {
+                signingConfig = signingConfigs.getByName("release")
+            } else {
+                // Fall back to debug signing if keystore not configured
+                signingConfig = signingConfigs.getByName("debug")
+            }
         }
     }
 }
